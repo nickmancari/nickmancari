@@ -1,21 +1,34 @@
-### Well, hey there! 👋
+### Nick Mancari
+Software Engineer — systems, infrastructure, applications, and tools that stay out of the way.
 
-My name is Nick Mancari and I'm a Software Engineer who likes to make his own tools, with over 11 years experience in tech actively working with Linux servers, IT infrastructure, and Software Development. I like to build things and solve problems. I live in the command line and I love to contribute to open source projects!
+12+ years building reliable things with Linux, Ruby, and Go. I work close to the
+metal — servers, CLIs, Ruby on Rails apps, infrastructure — and I ship tools I'd actually use myself.
 
-<br><br>
+---
 
-<img align="left" alt="Go" width="30px" src="https://simpleicons.org/icons/go.svg"/>
-<img align="left" alt="Rust" width="30px" src="https://simpleicons.org/icons/rust.svg"/>
-<img align="left" alt="Ruby" width="30px" src="https://simpleicons.org/icons/ruby.svg"/>
-<img align="left" alt="Git" width="30px" src="https://simpleicons.org/icons/git.svg"/>
-<img align="left" alt="BASH" width="30px" src="https://simpleicons.org/icons/gnubash.svg"/>
-<img align="left" alt="HTML" width="30px" src="https://simpleicons.org/icons/html5.svg"/>
-<img align="left" alt="Cloudflare" width="30px" src="https://simpleicons.org/icons/cloudflare.svg"/>
+#### Now
+- Building **[project]** — [one line on what it is]
+- Exploring [topic / language / domain you're going deep on]
 
-<br><br>
+#### Selected work
+- **[project-name](https://github.com/nickmancari/project-name)** — one line on what it does and why it's interesting.
+- **[project-name](https://github.com/nickmancari/project-name)** — one line.
+- **[project-name](https://github.com/nickmancari/project-name)** — one line.
 
-![](https://img.shields.io/badge/OS-Linux-informational?style=flat&logo=Linux&logoColor=white&color=2bbc8a)
-![](https://img.shields.io/badge/Editor-Vim-informational?style=flat&logo=Vim&logoColor=white&color=2bbc8a)
-![](https://img.shields.io/badge/Shell-Bash-informational?style=flat&logo=gnu-bash&logoColor=white&color=2bbc8a)
-![](https://img.shields.io/badge/Code-Go-informational?style=flat&logo=go&logoColor=white&color=00add8)
-![](https://img.shields.io/badge/Cloud-DigitalOcean-informational?style=flat&logo=digitalocean&logoColor=white&color=0080ff)
+#### Stack
+**Languages** &nbsp;·&nbsp; Go, Ruby, Bash  
+**Infra** &nbsp;·&nbsp; Linux, DigitalOcean, Cloudflare  
+**Tools** &nbsp;·&nbsp; Vim, Git, tmux
+
+#### Elsewhere
+[Website](https://yoursite.com) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/...) &nbsp;·&nbsp; [Email](mailto:you@example.com)
+
+---
+
+---
+
+<sub>stats</sub>
+
+<a href="https://github.com/anuraghazra/github-readme-stats">
+  <img src="https://github-readme-stats.vercel.app/api?username=nickmancari&hide_border=true&hide_rank=true&show_icons=true&include_all_commits=true&count_private=true&hide_title=false&card_width=480&bg_color=00000000&text_color=8b949e&icon_color=58a6ff&title_color=58a6ff" alt="Nick's GitHub stats" />
+</a>
