@@ -5,7 +5,6 @@ My name is Nick Mancari and I'm a Software Engineer who likes to make his own to
 <br><br>
 
 <img align="left" alt="Go" width="30px" src="https://simpleicons.org/icons/go.svg"/>
-<img align="left" alt="Rust" width="30px" src="https://simpleicons.org/icons/rust.svg"/>
 <img align="left" alt="Ruby" width="30px" src="https://simpleicons.org/icons/ruby.svg"/>
 <img align="left" alt="Git" width="30px" src="https://simpleicons.org/icons/git.svg"/>
 <img align="left" alt="BASH" width="30px" src="https://simpleicons.org/icons/gnubash.svg"/>
